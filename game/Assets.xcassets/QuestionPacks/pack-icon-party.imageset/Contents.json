@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "pack-icon-party.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

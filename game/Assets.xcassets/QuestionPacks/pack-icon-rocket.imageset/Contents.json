@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "pack-icon-rocket.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

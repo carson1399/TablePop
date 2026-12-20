@@ -1,0 +1,178 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "E7B9C3D1",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "29.99",
+      "familyShareable" : true,
+      "internalID" : "6740000103",
+      "localizations" : [
+        {
+          "description" : "Unlock all Pro packs with one purchase.",
+          "displayName" : "Lifetime Unlock",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "一次买断，解锁全部专业版题包。",
+          "displayName" : "终身买断",
+          "locale" : "zh_Hans"
+        }
+      ],
+      "productID" : "com.craosn.partyclub.pro.lifetime",
+      "referenceName" : "Lifetime Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21500001",
+      "localizations" : [
+        {
+          "description" : "Unlock all Pro themed question packs across every game in TablePop",
+          "displayName" : "TablePop Pro",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "解锁 TablePop 全部游戏的专业版主题题包。",
+          "displayName" : "TablePop 专业版",
+          "locale" : "zh_Hans"
+        }
+      ],
+      "name" : "TablePop Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "2.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6740000101",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "All Pro packs with weekly access.",
+              "displayName" : "Weekly Pass",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "按周订阅，解锁全部专业版题包。",
+              "displayName" : "周卡会员",
+              "locale" : "zh_Hans"
+            }
+          ],
+          "productID" : "com.craosn.partyclub.pro.weekly",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "Weekly Pass",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "19.99",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "6740000102",
+          "introductoryOffer" : {
+            "internalID" : "6740000201",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "All Pro packs with annual access.",
+              "displayName" : "Annual Pro",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "按年订阅，解锁全部专业版题包。",
+              "displayName" : "年度会员",
+              "locale" : "zh_Hans"
+            }
+          ],
+          "productID" : "com.craosn.partyclub.pro.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Annual Pro",
+          "subscriptionGroupID" : "21500001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "pack-imp_sports.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

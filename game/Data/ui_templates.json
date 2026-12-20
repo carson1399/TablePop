@@ -1,0 +1,1298 @@
+{
+  "{0} players": {
+    "fr": "{0} joueurs",
+    "de": "{0} Spieler",
+    "ru": "{0} игроков",
+    "es": "{0} jugadores",
+    "ja": "{0}人",
+    "ko": "{0}명"
+  },
+  "Purchase could not be completed: {0}": {
+    "fr": "L'achat n'a pas pu aboutir : {0}",
+    "de": "Kauf konnte nicht abgeschlossen werden: {0}",
+    "ru": "Не удалось завершить покупку: {0}",
+    "es": "No se pudo completar la compra: {0}",
+    "ja": "購入を完了できませんでした：{0}",
+    "ko": "구매를 완료하지 못했습니다: {0}"
+  },
+  "Could not restore purchases: {0}": {
+    "fr": "Impossible de restaurer les achats : {0}",
+    "de": "Käufe konnten nicht wiederhergestellt werden: {0}",
+    "ru": "Не удалось восстановить покупки: {0}",
+    "es": "No se pudieron restaurar las compras: {0}",
+    "ja": "購入を復元できませんでした：{0}",
+    "ko": "구매를 복원하지 못했습니다: {0}"
+  },
+  "{0}/wk": {
+    "fr": "{0}/sem.",
+    "de": "{0}/Wo.",
+    "ru": "{0}/нед.",
+    "es": "{0}/sem.",
+    "ja": "{0}/週",
+    "ko": "{0}/주"
+  },
+  "{0}-Day Free Trial": {
+    "fr": "{0} jours gratuits",
+    "de": "{0} Tage gratis",
+    "ru": "{0} дн. бесплатно",
+    "es": "{0} días gratis",
+    "ja": "{0}日間無料トライアル",
+    "ko": "{0}일 무료 체험"
+  },
+  "{0}-Week Free Trial": {
+    "fr": "{0} semaines gratuites",
+    "de": "{0} Wochen gratis",
+    "ru": "{0} нед. бесплатно",
+    "es": "{0} semanas gratis",
+    "ja": "{0}週間無料トライアル",
+    "ko": "{0}주 무료 체험"
+  },
+  "{0}-Month Free Trial": {
+    "fr": "{0} mois gratuits",
+    "de": "{0} Monate gratis",
+    "ru": "{0} мес. бесплатно",
+    "es": "{0} meses gratis",
+    "ja": "{0}か月無料トライアル",
+    "ko": "{0}개월 무료 체험"
+  },
+  "{0}-Year Free Trial": {
+    "fr": "{0} ans gratuits",
+    "de": "{0} Jahre gratis",
+    "ru": "{0} г. бесплатно",
+    "es": "{0} años gratis",
+    "ja": "{0}年間無料トライアル",
+    "ko": "{0}년 무료 체험"
+  },
+  "Pump {0} more to pass": {
+    "fr": "Pompez encore {0} fois pour passer",
+    "de": "Noch {0}-mal pumpen zum Weitergeben",
+    "ru": "Накачайте ещё {0} раз, чтобы передать",
+    "es": "Bombea {0} veces más para pasar",
+    "ja": "あと{0}回ポンプすると交代",
+    "ko": "{0}번 더 펌프하면 넘어갑니다"
+  },
+  "Pass to {0}": {
+    "fr": "Passez à {0}",
+    "de": "Weiter an {0}",
+    "ru": "Передайте {0}",
+    "es": "Pasa a {0}",
+    "ja": "{0}に交代",
+    "ko": "{0}에게 넘기기"
+  },
+  "Burst on pump #{0}": {
+    "fr": "Éclate au pompage n°{0}",
+    "de": "Geplatzt bei Pumpstoß Nr. {0}",
+    "ru": "Лопнул на {0}-м качке",
+    "es": "Estalla en el bombeo n.º {0}",
+    "ja": "{0}回目のポンプで破裂",
+    "ko": "{0}번째 펌프에서 터짐"
+  },
+  "Score · {0}": {
+    "fr": "Score · {0}",
+    "de": "Punkte · {0}",
+    "ru": "Счёт · {0}",
+    "es": "Puntos · {0}",
+    "ja": "スコア · {0}",
+    "ko": "점수 · {0}"
+  },
+  "{0} Correct": {
+    "fr": "{0} bonnes réponses",
+    "de": "{0} richtig",
+    "ru": "Верно: {0}",
+    "es": "{0} aciertos",
+    "ja": "{0}問正解",
+    "ko": "{0}개 정답"
+  },
+  "Team A: {0}": {
+    "fr": "Équipe A : {0}",
+    "de": "Team A: {0}",
+    "ru": "Команда A: {0}",
+    "es": "Equipo A: {0}",
+    "ja": "Aチーム：{0}",
+    "ko": "A팀: {0}"
+  },
+  "Team B: {0}": {
+    "fr": "Équipe B : {0}",
+    "de": "Team B: {0}",
+    "ru": "Команда B: {0}",
+    "es": "Equipo B: {0}",
+    "ja": "Bチーム：{0}",
+    "ko": "B팀: {0}"
+  },
+  "Tooth {0}": {
+    "fr": "Dent {0}",
+    "de": "Zahn {0}",
+    "ru": "Зуб {0}",
+    "es": "Diente {0}",
+    "ja": "歯 {0}",
+    "ko": "{0}번 이"
+  },
+  "Triggered on tooth #{0}": {
+    "fr": "Déclenché à la dent n°{0}",
+    "de": "Bei Zahn Nr. {0} ausgelöst",
+    "ru": "Сработало на зубе №{0}",
+    "es": "Activado en el diente n.º {0}",
+    "ja": "{0}番目の歯で作動",
+    "ko": "{0}번 이에서 발동"
+  },
+  "{0} selected · {1}": {
+    "fr": "{0} sélectionnés · {1}",
+    "de": "{0} ausgewählt · {1}",
+    "ru": "Выбрано: {0} · {1}",
+    "es": "{0} seleccionados · {1}",
+    "ja": "{0}人選択中 · {1}",
+    "ko": "{0}명 선택 · {1}"
+  },
+  "{0} dropped the crown": {
+    "fr": "{0} a fait tomber la couronne",
+    "de": "{0} hat die Krone fallen lassen",
+    "ru": "{0} уронил(а) корону",
+    "es": "{0} ha dejado caer la corona",
+    "ja": "{0}が王冠を落としました",
+    "ko": "{0}이(가) 왕관을 떨어뜨렸어요"
+  },
+  "{0}’s turn": {
+    "fr": "Au tour de {0}",
+    "de": "{0} ist dran",
+    "ru": "Ход {0}",
+    "es": "Turno de {0}",
+    "ja": "{0}の番です",
+    "ko": "{0} 차례"
+  },
+  "Round {0} of {1}": {
+    "fr": "Manche {0} sur {1}",
+    "de": "Runde {0} von {1}",
+    "ru": "Раунд {0} из {1}",
+    "es": "Ronda {0} de {1}",
+    "ja": "ラウンド {0}/{1}",
+    "ko": "라운드 {0}/{1}"
+  },
+  "Drawing from unlocked packs so everyone gets a unique card ({0} needed).": {
+    "fr": "Tirage dans les packs débloqués pour que chacun ait une carte unique ({0} requises).",
+    "de": "Ziehung aus freigeschalteten Paketen, damit jeder eine eigene Karte bekommt ({0} nötig).",
+    "ru": "Тяну из открытых наборов, чтобы у всех были разные карточки (нужно {0}).",
+    "es": "Se sortea de los paquetes desbloqueados para que cada uno tenga una carta única (se necesitan {0}).",
+    "ja": "解放済みパックから重複なしで引いています（{0}問必要）。",
+    "ko": "해금한 팩에서 겹치지 않게 뽑아요 ({0}문제 필요)."
+  },
+  "Unlocked packs have {0} unique cards ({1} needed); extra turns will reshuffle.": {
+    "fr": "Les packs débloqués contiennent {0} cartes uniques ({1} requises) ; les tours en plus remélangeront.",
+    "de": "Freigeschaltete Pakete haben {0} einzigartige Karten ({1} nötig); zusätzliche Züge werden neu gemischt.",
+    "ru": "В открытых наборах {0} уникальных карточек (нужно {1}); лишние ходы перемешают колоду.",
+    "es": "Los paquetes desbloqueados tienen {0} cartas únicas (se necesitan {1}); los turnos extra se volverán a mezclar.",
+    "ja": "解放済みパックには重複なしのカードが{0}枚あります（{1}枚必要）。余ったターンはシャッフルされます。",
+    "ko": "해금한 팩에 겹치지 않는 카드가 {0}장 있어요({1}장 필요). 남는 차례는 다시 섞입니다."
+  },
+  "This pack has {0} cards ({1} needed). Enable Mix Unlocked Packs above to avoid repeating revealed answers.": {
+    "fr": "Ce pack contient {0} cartes ({1} requises). Activez Mixer les packs débloqués ci-dessus pour éviter de répéter les réponses dévoilées.",
+    "de": "Dieses Paket hat {0} Karten ({1} nötig). Aktiviere oben „Pakete mischen“, um wiederholte Antworten zu vermeiden.",
+    "ru": "В этом наборе {0} карточек (нужно {1}). Включите «Смешивать открытые наборы» выше, чтобы не повторять уже открытые ответы.",
+    "es": "Este paquete tiene {0} cartas (se necesitan {1}). Activa Mezclar paquetes desbloqueados arriba para no repetir respuestas reveladas.",
+    "ja": "このパックには{0}枚のカードがあります（{1}枚必要）。上の「解放済みパックを混ぜる」をオンにすると、開示済みの答えの重複を防げます。",
+    "ko": "이 팩에는 카드가 {0}장 있어요({1}장 필요). 위의 '해금한 팩 섞기'를 켜면 이미 나온 답이 반복되지 않아요."
+  },
+  "{0} guesses": {
+    "fr": "{0} devine",
+    "de": "{0} rät",
+    "ru": "{0} угадывает",
+    "es": "{0} adivina",
+    "ja": "{0}が当てる",
+    "ko": "{0}이(가) 추측"
+  },
+  "Team Score · {0}": {
+    "fr": "Score d'équipe · {0}",
+    "de": "Teampunkte · {0}",
+    "ru": "Счёт команды · {0}",
+    "es": "Puntuación del equipo · {0}",
+    "ja": "チームスコア · {0}",
+    "ko": "팀 점수 · {0}"
+  },
+  "{0} drew": {
+    "fr": "{0} a dessiné",
+    "de": "{0} hat gezeichnet",
+    "ru": "{0} рисовал(а)",
+    "es": "{0} dibujó",
+    "ja": "{0}が描いた",
+    "ko": "{0}이(가) 그림"
+  },
+  "{0} guessed": {
+    "fr": "{0} a deviné",
+    "de": "{0} hat geraten",
+    "ru": "{0} угадал(а)",
+    "es": "{0} adivinó",
+    "ja": "{0}が当てた",
+    "ko": "{0}이(가) 맞힘"
+  },
+  "Team solved {0} this turn (total {1}).": {
+    "fr": "L'équipe a trouvé {0} mot(s) ce tour (total {1}).",
+    "de": "Das Team hat in diesem Zug {0} gelöst (gesamt {1}).",
+    "ru": "Команда угадала {0} за этот ход (всего {1}).",
+    "es": "El equipo ha acertado {0} en este turno (total {1}).",
+    "ja": "このターンでチームは{0}問正解（合計{1}問）。",
+    "ko": "이번 차례에 팀이 {0}개 맞혔어요 (누적 {1}개)."
+  },
+  "{0} and {1} each scored {2}.": {
+    "fr": "{0} et {1} marquent chacun {2} point(s).",
+    "de": "{0} und {1} erhalten je {2} Punkt(e).",
+    "ru": "{0} и {1} получают по {2} очку.",
+    "es": "{0} y {1} suman {2} punto(s) cada uno.",
+    "ja": "{0}と{1}がそれぞれ{2}点獲得。",
+    "ko": "{0}와 {1}이(가) 각각 {2}점을 얻었어요."
+  },
+  "Nice work! +{0}": {
+    "fr": "Bien joué ! +{0}",
+    "de": "Stark! +{0}",
+    "ru": "Отлично! +{0}",
+    "es": "¡Bien hecho! +{0}",
+    "ja": "お見事！+{0}",
+    "ko": "잘했어요! +{0}"
+  },
+  "Answer: {0}": {
+    "fr": "Réponse : {0}",
+    "de": "Antwort: {0}",
+    "ru": "Ответ: {0}",
+    "es": "Respuesta: {0}",
+    "ja": "答え：{0}",
+    "ko": "정답: {0}"
+  },
+  "Card {0} of {1}": {
+    "fr": "Carte {0} sur {1}",
+    "de": "Karte {0} von {1}",
+    "ru": "Карточка {0} из {1}",
+    "es": "Carta {0} de {1}",
+    "ja": "カード {0}/{1}",
+    "ko": "카드 {0}/{1}"
+  },
+  "Start {0}s": {
+    "fr": "Démarrer {0} s",
+    "de": "{0} s starten",
+    "ru": "Старт {0} с",
+    "es": "Empezar {0} s",
+    "ja": "{0}秒スタート",
+    "ko": "{0}초 시작"
+  },
+  "{0} seconds": {
+    "fr": "{0} secondes",
+    "de": "{0} Sekunden",
+    "ru": "{0} секунд",
+    "es": "{0} segundos",
+    "ja": "{0}秒",
+    "ko": "{0}초"
+  },
+  "{0} pts": {
+    "fr": "{0} pts",
+    "de": "{0} Pkt.",
+    "ru": "{0} очк.",
+    "es": "{0} pts",
+    "ja": "{0}点",
+    "ko": "{0}점"
+  },
+  "First goal ${0} · Shop after clearing": {
+    "fr": "Premier objectif {0} $ · Boutique après validation",
+    "de": "Erstes Ziel {0} $ · Shop nach dem Schaffen",
+    "ru": "Первая цель ${0} · Магазин после прохождения",
+    "es": "Primer objetivo ${0} · Tienda al superarlo",
+    "ja": "第1ステージ目標 ${0} · クリア後にショップ",
+    "ko": "첫 목표 ${0} · 클리어 후 상점"
+  },
+  "Passes · {0}": {
+    "fr": "Passes · {0}",
+    "de": "Weitergaben · {0}",
+    "ru": "Передачи · {0}",
+    "es": "Pases · {0}",
+    "ja": "パス · {0}",
+    "ko": "전달 · {0}"
+  },
+  "{0} passes · {1}": {
+    "fr": "{0} passes · {1}",
+    "de": "{0} Weitergaben · {1}",
+    "ru": "Передач: {0} · {1}",
+    "es": "{0} pases · {1}",
+    "ja": "{0}回パス · {1}",
+    "ko": "{0}번 전달 · {1}"
+  },
+  "{0} min": {
+    "fr": "{0} min",
+    "de": "{0} Min.",
+    "ru": "{0} мин",
+    "es": "{0} min",
+    "ja": "{0}分",
+    "ko": "{0}분"
+  },
+  "Next · {0}": {
+    "fr": "Suivant · {0}",
+    "de": "Weiter · {0}",
+    "ru": "Далее · {0}",
+    "es": "Siguiente · {0}",
+    "ja": "次 · {0}",
+    "ko": "다음 · {0}"
+  },
+  "{0} goes first!": {
+    "fr": "{0} commence !",
+    "de": "{0} beginnt!",
+    "ru": "{0} начинает!",
+    "es": "¡{0} empieza!",
+    "ja": "{0}からスタート！",
+    "ko": "{0}부터 시작!"
+  },
+  "{0} WAS the Imposter!": {
+    "fr": "{0} ÉTAIT l'Imposteur !",
+    "de": "{0} WAR der Imposter!",
+    "ru": "{0} — самозванец!",
+    "es": "¡{0} ERA el Impostor!",
+    "ja": "{0}はインポスターでした！",
+    "ko": "{0}은(는) 임포스터였어요!"
+  },
+  "Last chance to steal the win! Can {0} guess the secret word?": {
+    "fr": "Dernière chance de voler la victoire ! {0} peut-il deviner le mot secret ?",
+    "de": "Letzte Chance auf den Sieg! Kann {0} das geheime Wort erraten?",
+    "ru": "Последний шанс украсть победу! {0} угадает секретное слово?",
+    "es": "¡Última oportunidad para robar la victoria! ¿{0} adivina la palabra secreta?",
+    "ja": "逆転の最後のチャンス！{0}はひみつの言葉を当てられる？",
+    "ko": "역전의 마지막 기회! {0}이(가) 비밀 단어를 맞힐 수 있을까요?"
+  },
+  "{0} guessed '{1}' and stole the win!": {
+    "fr": "{0} a deviné « {1} » et volé la victoire !",
+    "de": "{0} hat „{1}“ geraten und den Sieg gestohlen!",
+    "ru": "{0} угадал(а) «{1}» и украл(а) победу!",
+    "es": "¡{0} adivinó «{1}» y robó la victoria!",
+    "ja": "{0}が「{1}」を当てて逆転勝利！",
+    "ko": "{0}이(가) '{1}'을(를) 맞히고 역전승!"
+  },
+  "{0} missed the guess — Civilians win!": {
+    "fr": "{0} s'est trompé — les civils gagnent !",
+    "de": "{0} hat falsch geraten – die Zivilisten gewinnen!",
+    "ru": "{0} не угадал(а) — победа мирных!",
+    "es": "{0} falló — ¡ganan los civiles!",
+    "ja": "{0}は外しました — 市民の勝利！",
+    "ko": "{0}이(가) 못 맞혔어요 — 시민 승리!"
+  },
+  "Next Round ({0}/{1})": {
+    "fr": "Manche suivante ({0}/{1})",
+    "de": "Nächste Runde ({0}/{1})",
+    "ru": "Следующий раунд ({0}/{1})",
+    "es": "Siguiente ronda ({0}/{1})",
+    "ja": "次のラウンド ({0}/{1})",
+    "ko": "다음 라운드 ({0}/{1})"
+  },
+  "{0} was innocent! The Imposter fooled everyone.": {
+    "fr": "{0} était innocent ! L'Imposteur a trompé tout le monde.",
+    "de": "{0} war unschuldig! Der Imposter hat alle getäuscht.",
+    "ru": "{0} был(а) невиновен(на)! Самозванец обманул всех.",
+    "es": "¡{0} era inocente! El Impostor engañó a todos.",
+    "ja": "{0}は無実でした！インポスターにみんな騙された。",
+    "ko": "{0}은(는) 억울한 시민이었어요! 임포스터가 모두를 속였습니다."
+  },
+  "Secret Word: {0}": {
+    "fr": "Mot secret : {0}",
+    "de": "Geheimes Wort: {0}",
+    "ru": "Секретное слово: {0}",
+    "es": "Palabra secreta: {0}",
+    "ja": "ひみつの言葉：{0}",
+    "ko": "비밀 단어: {0}"
+  },
+  "Question {0} of {1}": {
+    "fr": "Question {0} sur {1}",
+    "de": "Frage {0} von {1}",
+    "ru": "Вопрос {0} из {1}",
+    "es": "Pregunta {0} de {1}",
+    "ja": "第{0}問/{1}問",
+    "ko": "질문 {0}/{1}"
+  },
+  "{0} / {1} voted": {
+    "fr": "{0} / {1} ont voté",
+    "de": "{0} / {1} haben abgestimmt",
+    "ru": "Проголосовало: {0} / {1}",
+    "es": "{0} / {1} han votado",
+    "ja": "投票済み {0} / {1}",
+    "ko": "{0} / {1} 투표 완료"
+  },
+  "{0} votes": {
+    "fr": "{0} voix",
+    "de": "{0} Stimmen",
+    "ru": "{0} голосов",
+    "es": "{0} votos",
+    "ja": "{0}票",
+    "ko": "{0}표"
+  },
+  "{0} prompts finished": {
+    "fr": "{0} défis terminés",
+    "de": "{0} Aufgaben geschafft",
+    "ru": "Пройдено заданий: {0}",
+    "es": "{0} retos completados",
+    "ja": "{0}問完了",
+    "ko": "{0}문제 완료"
+  },
+  "{0} · {1} left": {
+    "fr": "{0} · {1} restants",
+    "de": "{0} · {1} übrig",
+    "ru": "{0} · осталось {1}",
+    "es": "{0} · quedan {1}",
+    "ja": "{0} · 残り{1}本",
+    "ko": "{0} · {1}개 남음"
+  },
+  "{0} prompts": {
+    "fr": "{0} défis",
+    "de": "{0} Aufgaben",
+    "ru": "Заданий: {0}",
+    "es": "{0} retos",
+    "ja": "全{0}問",
+    "ko": "총 {0}문제"
+  },
+  "{0} left": {
+    "fr": "{0} restants",
+    "de": "{0} übrig",
+    "ru": "Осталось: {0}",
+    "es": "Quedan {0}",
+    "ja": "残り{0}",
+    "ko": "{0}개 남음"
+  },
+  "{0} of {1} players have voted so far. Unvoted players won't count.": {
+    "fr": "{0} joueurs sur {1} ont déjà voté. Les joueurs qui n'ont pas voté ne comptent pas.",
+    "de": "{0} von {1} Spielern haben bisher abgestimmt. Wer nicht abstimmt, zählt nicht.",
+    "ru": "Проголосовали {0} из {1} игроков. Голоса непроголосовавших не учитываются.",
+    "es": "{0} de {1} jugadores ya han votado. Quienes no voten no contarán.",
+    "ja": "現在 {0}/{1} 人が投票済み。未投票のプレイヤーは集計されません。",
+    "ko": "지금까지 {1}명 중 {0}명이 투표했어요. 투표하지 않은 플레이어는 집계되지 않습니다."
+  },
+  "Remove {0}": {
+    "fr": "Retirer {0}",
+    "de": "{0} entfernen",
+    "ru": "Убрать {0}",
+    "es": "Quitar a {0}",
+    "ja": "{0}を外す",
+    "ko": "{0} 빼기"
+  },
+  "{0}/{1} ready": {
+    "fr": "{0}/{1} prêts",
+    "de": "{0}/{1} bereit",
+    "ru": "Готовы: {0}/{1}",
+    "es": "{0}/{1} listos",
+    "ja": "{0}/{1} 準備完了",
+    "ko": "{0}/{1} 준비 완료"
+  },
+  "Table Progress ({0}/{1})": {
+    "fr": "Progression de la table ({0}/{1})",
+    "de": "Tischfortschritt ({0}/{1})",
+    "ru": "Прогресс стола ({0}/{1})",
+    "es": "Progreso de la mesa ({0}/{1})",
+    "ja": "全員の進行状況（{0}/{1}）",
+    "ko": "테이블 진행 ({0}/{1})"
+  },
+  "{0}/{1} voted": {
+    "fr": "{0}/{1} ont voté",
+    "de": "{0}/{1} haben abgestimmt",
+    "ru": "Проголосовали: {0}/{1}",
+    "es": "{0}/{1} han votado",
+    "ja": "{0}/{1} 投票済み",
+    "ko": "{0}/{1} 투표 완료"
+  },
+  "Votes Locked ({0}/{1})": {
+    "fr": "Votes verrouillés ({0}/{1})",
+    "de": "Stimmen fixiert ({0}/{1})",
+    "ru": "Голоса зафиксированы ({0}/{1})",
+    "es": "Votos confirmados ({0}/{1})",
+    "ja": "投票確定（{0}/{1}）",
+    "ko": "투표 확정 ({0}/{1})"
+  },
+  "{0} cards": {
+    "fr": "{0} cartes",
+    "de": "{0} Karten",
+    "ru": "{0} карт",
+    "es": "{0} cartas",
+    "ja": "{0}枚",
+    "ko": "{0}장"
+  },
+  "Roles in Deck ({0})": {
+    "fr": "Rôles dans le paquet ({0})",
+    "de": "Rollen im Stapel ({0})",
+    "ru": "Роли в колоде ({0})",
+    "es": "Roles en el mazo ({0})",
+    "ja": "今回の役職デッキ（{0}枚）",
+    "ko": "이번 역할 덱 ({0}장)"
+  },
+  "Started as {0}": {
+    "fr": "Début : {0}",
+    "de": "Gestartet als {0}",
+    "ru": "Стартовая роль: {0}",
+    "es": "Empezó como {0}",
+    "ja": "初期役職：{0}",
+    "ko": "시작 역할: {0}"
+  },
+  "Fellow Devil: {0}": {
+    "fr": "Compère Diable : {0}",
+    "de": "Mitdämon: {0}",
+    "ru": "Соратник-демон: {0}",
+    "es": "Compinche Diablo: {0}",
+    "ja": "仲間の小悪魔：{0}",
+    "ko": "동료 꼬마 악마: {0}"
+  },
+  "Voted · {0}": {
+    "fr": "Vote · {0}",
+    "de": "Stimme · {0}",
+    "ru": "Голос · {0}",
+    "es": "Voto · {0}",
+    "ja": "投票先 · {0}",
+    "ko": "투표 · {0}"
+  },
+  "Vote {0}": {
+    "fr": "Voter {0}",
+    "de": "{0} wählen",
+    "ru": "Голосовать за {0}",
+    "es": "Votar a {0}",
+    "ja": "{0}に投票",
+    "ko": "{0}에게 투표"
+  },
+  "Card #{0}": {
+    "fr": "Carte n°{0}",
+    "de": "Karte Nr. {0}",
+    "ru": "Карта №{0}",
+    "es": "Carta n.º {0}",
+    "ja": "カード #{0}",
+    "ko": "카드 #{0}"
+  },
+  "Waiting for others… ({0}/{1})": {
+    "fr": "En attente des autres… ({0}/{1})",
+    "de": "Warten auf die anderen… ({0}/{1})",
+    "ru": "Ждём остальных… ({0}/{1})",
+    "es": "Esperando a los demás… ({0}/{1})",
+    "ja": "他のプレイヤーを待機中…（{0}/{1}）",
+    "ko": "다른 플레이어 기다리는 중… ({0}/{1})"
+  },
+  "Eliminated: {0}": {
+    "fr": "Éliminés : {0}",
+    "de": "Ausgeschieden: {0}",
+    "ru": "Выбыли: {0}",
+    "es": "Eliminados: {0}",
+    "ja": "脱落：{0}",
+    "ko": "탈락: {0}"
+  },
+  "You peeked Center #{0}: {1}.": {
+    "fr": "Vous avez regardé le centre n°{0} : {1}.",
+    "de": "Du hast Mitte Nr. {0} angesehen: {1}.",
+    "ru": "Вы подсмотрели центр №{0}: {1}.",
+    "es": "Miraste el centro n.º {0}: {1}.",
+    "ja": "中央カード #{0} を覗きました：{1}。",
+    "ko": "중앙 카드 #{0}을(를) 엿봤어요: {1}."
+  },
+  "Your fellow Little Devil: {0}.": {
+    "fr": "Votre compère Petit Diable : {0}.",
+    "de": "Dein Mit-Kleindämon: {0}.",
+    "ru": "Ваш соратник-маленький демон: {0}.",
+    "es": "Tu compinche Pequeño Diablo: {0}.",
+    "ja": "仲間の小悪魔：{0}。",
+    "ko": "동료 꼬마 악마: {0}."
+  },
+  "{0}'s initial card is: {1}.": {
+    "fr": "La carte initiale de {0} est : {1}.",
+    "de": "Die Startkarte von {0} ist: {1}.",
+    "ru": "Исходная карта {0}: {1}.",
+    "es": "La carta inicial de {0} es: {1}.",
+    "ja": "{0}の初期カードは {1} です。",
+    "ko": "{0}의 시작 카드는 {1}입니다."
+  },
+  "Center #{0}: {1} · Center #{2}: {3}.": {
+    "fr": "Centre n°{0} : {1} · Centre n°{2} : {3}.",
+    "de": "Mitte Nr. {0}: {1} · Mitte Nr. {2}: {3}.",
+    "ru": "Центр №{0}: {1} · Центр №{2}: {3}.",
+    "es": "Centro n.º {0}: {1} · Centro n.º {2}: {3}.",
+    "ja": "中央 #{0}：{1} · 中央 #{2}：{3}。",
+    "ko": "중앙 #{0}: {1} · 중앙 #{2}: {3}."
+  },
+  "You stole {0}'s card! You are NOW Little Devil (Evil Team!) unless swapped later.": {
+    "fr": "Vous avez volé la carte de {0} ! Vous êtes DÉSORMAIS Petit Diable (équipe démoniaque !), sauf échange ultérieur.",
+    "de": "Du hast {0}s Karte gestohlen! Du bist JETZT Kleindämon (Böses Team!), außer du wirst später getauscht.",
+    "ru": "Вы украли карту {0}! Теперь вы Маленький демон (злая команда!), если вас не поменяют позже.",
+    "es": "¡Robaste la carta de {0}! AHORA eres Pequeño Diablo (¡equipo malvado!), salvo que te cambien después.",
+    "ja": "{0}のカードを盗みました！今のあなたは小悪魔（悪魔チーム！）です。後で入れ替わらない限りそのまま。",
+    "ko": "{0}의 카드를 훔쳤어요! 지금 당신은 꼬마 악마(악마 팀!)입니다. 이후에 바뀌지 않는다면요."
+  },
+  "You stole {0}'s card! Your new role is: {1}.": {
+    "fr": "Vous avez volé la carte de {0} ! Votre nouveau rôle est : {1}.",
+    "de": "Du hast {0}s Karte gestohlen! Deine neue Rolle ist: {1}.",
+    "ru": "Вы украли карту {0}! Ваша новая роль: {1}.",
+    "es": "¡Robaste la carta de {0}! Tu nuevo rol es: {1}.",
+    "ja": "{0}のカードを盗みました！新しい役職は {1} です。",
+    "ko": "{0}의 카드를 훔쳤어요! 새 역할은 {1}입니다."
+  },
+  "You secretly swapped {0} and {1}!": {
+    "fr": "Vous avez échangé en secret {0} et {1} !",
+    "de": "Du hast {0} und {1} heimlich getauscht!",
+    "ru": "Вы тайно поменяли местами {0} и {1}!",
+    "es": "¡Intercambiaste en secreto a {0} y {1}!",
+    "ja": "{0}と{1}のカードをこっそり入れ替えました！",
+    "ko": "{0}와 {1}의 카드를 몰래 바꿨어요!"
+  },
+  "You blindly swapped your card with Center #{0} (you don't know what you became)!": {
+    "fr": "Vous avez échangé à l'aveugle votre carte avec le centre n°{0} (vous ignorez ce que vous êtes devenu) !",
+    "de": "Du hast deine Karte blind mit Mitte Nr. {0} getauscht (du weißt nicht, was du geworden bist)!",
+    "ru": "Вы вслепую поменяли свою карту с центром №{0} (и не знаете, кем стали)!",
+    "es": "¡Cambiaste a ciegas tu carta con el centro n.º {0} (no sabes en qué te convertiste)!",
+    "ja": "中央カード #{0} と自分のカードを盲目的に交換しました（何になったかは分かりません）！",
+    "ko": "중앙 카드 #{0}과(와) 내 카드를 무작위로 바꿨어요 (무엇이 됐는지는 몰라요)!"
+  },
+  "{0} recognized each other as Little Devils.": {
+    "fr": "{0} se sont reconnus comme Petits Diables.",
+    "de": "{0} haben sich als Kleindämonen erkannt.",
+    "ru": "{0} узнали друг в друге маленьких демонов.",
+    "es": "{0} se reconocieron como Pequeños Diablos.",
+    "ja": "{0}はお互いを小悪魔だと認識しました。",
+    "ko": "{0}이(가) 서로 꼬마 악마임을 확인했어요."
+  },
+  "{0} (lone Devil) peeked at Center #{1} ({2}).": {
+    "fr": "{0} (Diable solitaire) a regardé le centre n°{1} ({2}).",
+    "de": "{0} (einsamer Teufel) hat sich Mitte Nr. {1} angesehen ({2}).",
+    "ru": "{0} (одинокий демон) подсмотрел центр №{1} ({2}).",
+    "es": "{0} (Diablo solitario) miró el centro n.º {1} ({2}).",
+    "ja": "{0}（孤独な悪魔）が中央 #{1}（{2}）を覗きました。",
+    "ko": "{0}(외톨이 악마)이(가) 중앙 #{1}({2})을(를) 엿봤어요."
+  },
+  "Cleric {0} inspected {1} ({2}).": {
+    "fr": "Le clerc {0} a inspecté {1} ({2}).",
+    "de": "Priester {0} hat {1} geprüft ({2}).",
+    "ru": "Священник {0} проверил {1} ({2}).",
+    "es": "El clérigo {0} inspeccionó a {1} ({2}).",
+    "ja": "聖職者 {0} が {1} を調べました（{2}）。",
+    "ko": "성직자 {0}이(가) {1}을(를) 조사했어요 ({2})."
+  },
+  "Cleric {0} checked Center #{1} ({2}) & #{3} ({4}).": {
+    "fr": "Le clerc {0} a vérifié le centre n°{1} ({2}) et n°{3} ({4}).",
+    "de": "Priester {0} hat Mitte Nr. {1} ({2}) und Nr. {3} ({4}) geprüft.",
+    "ru": "Священник {0} проверил центр №{1} ({2}) и №{3} ({4}).",
+    "es": "El clérigo {0} comprobó el centro n.º {1} ({2}) y n.º {3} ({4}).",
+    "ja": "聖職者 {0} が中央 #{1}（{2}）と #{3}（{4}）を確認しました。",
+    "ko": "성직자 {0}이(가) 중앙 #{1}({2})과 #{3}({4})을(를) 확인했어요."
+  },
+  "Detective {0} stole {1}'s card and became {2}!": {
+    "fr": "Le détective {0} a volé la carte de {1} et est devenu {2} !",
+    "de": "Detektiv {0} hat {1}s Karte gestohlen und ist {2} geworden!",
+    "ru": "Детектив {0} украл карту {1} и стал {2}!",
+    "es": "¡El detective {0} robó la carta de {1} y se convirtió en {2}!",
+    "ja": "探偵 {0} が {1} のカードを盗み、{2} になりました！",
+    "ko": "탐정 {0}이(가) {1}의 카드를 훔쳐 {2}이(가) 됐어요!"
+  },
+  "Magician {0} swapped {1} ↔ {2}!": {
+    "fr": "Le magicien {0} a échangé {1} ↔ {2} !",
+    "de": "Magier {0} hat {1} ↔ {2} getauscht!",
+    "ru": "Фокусник {0} поменял местами {1} ↔ {2}!",
+    "es": "¡El mago {0} intercambió {1} ↔ {2}!",
+    "ja": "マジシャン {0} が {1} ↔ {2} を入れ替えました！",
+    "ko": "마술사 {0}이(가) {1} ↔ {2}을(를) 바꿨어요!"
+  },
+  "Party King {0} blindly swapped with Center #{1} and became {2}!": {
+    "fr": "Le roi de la fête {0} a échangé à l'aveugle avec le centre n°{1} et est devenu {2} !",
+    "de": "Party-König {0} hat blind mit Mitte Nr. {1} getauscht und ist {2} geworden!",
+    "ru": "Король вечеринки {0} вслепую поменялся с центром №{1} и стал {2}!",
+    "es": "¡El rey de la fiesta {0} cambió a ciegas con el centro n.º {1} y se convirtió en {2}!",
+    "ja": "パーティーキング {0} が中央 #{1} と盲目交換し、{2} になりました！",
+    "ko": "파티 킹 {0}이(가) 중앙 #{1}과(와) 무작위로 바꿔 {2}이(가) 됐어요!"
+  },
+  "Dawn Check: Someone swapped you! You are NOW: {0}.": {
+    "fr": "Vérification de l'aube : quelqu'un vous a échangé ! Vous êtes DÉSORMAIS : {0}.",
+    "de": "Morgenprüfung: Jemand hat dich getauscht! Du bist JETZT: {0}.",
+    "ru": "Проверка на рассвете: вас подменили! Теперь вы: {0}.",
+    "es": "Comprobación del amanecer: ¡alguien te cambió! AHORA eres: {0}.",
+    "ja": "夜明けの確認：誰かにカードを入れ替えられました！今のあなたは：{0}。",
+    "ko": "새벽 확인: 누군가 당신을 바꿨어요! 지금 당신은: {0}."
+  },
+  "Curly DJ {0} woke up at dawn and saw: {1}.": {
+    "fr": "Le DJ bouclé {0} s'est réveillé à l'aube et a vu : {1}.",
+    "de": "Lockenkopf-DJ {0} ist im Morgengrauen aufgewacht und sah: {1}.",
+    "ru": "Кудрявый диджей {0} проснулся на рассвете и увидел: {1}.",
+    "es": "El DJ rizado {0} se despertó al alba y vio: {1}.",
+    "ja": "巻き毛DJ {0} が夜明けに目を覚まし、{1} を確認しました。",
+    "ko": "곱슬 DJ {0}이(가) 새벽에 깨어나 {1}을(를) 확인했어요."
+  },
+  "{0} completed": {
+    "fr": "{0} terminé(s)",
+    "de": "{0} abgeschlossen",
+    "ru": "Завершено: {0}",
+    "es": "{0} completados",
+    "ja": "{0}問完了",
+    "ko": "{0}개 완료"
+  },
+  "{0} draws · {1} guesses": {
+    "fr": "{0} dessine · {1} devine",
+    "de": "{0} zeichnet · {1} rät",
+    "ru": "{0} рисует · {1} угадывает",
+    "es": "{0} dibuja · {1} adivina",
+    "ja": "{0}が描いて · {1}が当てる",
+    "ko": "{0} 그림 · {1} 추측"
+  },
+  "Team +1 · {0}": {
+    "fr": "Équipe +1 · {0}",
+    "de": "Team +1 · {0}",
+    "ru": "Команда +1 · {0}",
+    "es": "Equipo +1 · {0}",
+    "ja": "チーム +1 · {0}",
+    "ko": "팀 +1 · {0}"
+  },
+  "{0} guessed {1}! +1 each": {
+    "fr": "{0} a deviné {1} ! +1 chacun",
+    "de": "{0} hat {1} geraten! +1 für beide",
+    "ru": "{0} угадал(а) {1}! По +1 каждому",
+    "es": "¡{0} adivinó {1}! +1 para cada uno",
+    "ja": "{0}が「{1}」を当てました！2人とも+1",
+    "ko": "{0}이(가) {1}을(를) 맞혔어요! 둘 다 +1"
+  },
+  "Skipped: {0}": {
+    "fr": "Passé : {0}",
+    "de": "Übersprungen: {0}",
+    "ru": "Пропущено: {0}",
+    "es": "Saltado: {0}",
+    "ja": "スキップ：{0}",
+    "ko": "건너뜀: {0}"
+  },
+  "Tie · {0}": {
+    "fr": "Égalité · {0}",
+    "de": "Gleichstand · {0}",
+    "ru": "Ничья · {0}",
+    "es": "Empate · {0}",
+    "ja": "同票 · {0}",
+    "ko": "동표 · {0}"
+  },
+  "Tie between {0}. Vote again.": {
+    "fr": "Égalité entre {0}. Votez à nouveau.",
+    "de": "Gleichstand zwischen {0}. Bitte neu abstimmen.",
+    "ru": "Равенство между {0}. Голосуйте снова.",
+    "es": "Empate entre {0}. Votad otra vez.",
+    "ja": "{0}が同票です。もう一度投票してください。",
+    "ko": "{0}이(가) 동표예요. 다시 투표하세요."
+  },
+  "Caught {0} · {1}": {
+    "fr": "Démasqué : {0} · {1}",
+    "de": "Erwischt: {0} · {1}",
+    "ru": "Пойман: {0} · {1}",
+    "es": "Atrapado: {0} · {1}",
+    "ja": "発見：{0} · {1}",
+    "ko": "검거: {0} · {1}"
+  },
+  "{0} was an Imposter. Find the other one!": {
+    "fr": "{0} était un Imposteur. Trouvez l'autre !",
+    "de": "{0} war ein Imposter. Findet den anderen!",
+    "ru": "{0} — самозванец. Найдите второго!",
+    "es": "{0} era un Impostor. ¡Encontrad al otro!",
+    "ja": "{0}はインポスターでした。もう1人を見つけよう！",
+    "ko": "{0}은(는) 임포스터였어요. 다른 한 명을 찾으세요!"
+  },
+  "{0} has one last guess": {
+    "fr": "{0} a un dernier essai",
+    "de": "{0} hat einen letzten Versuch",
+    "ru": "У {0} одна последняя попытка",
+    "es": "{0} tiene un último intento",
+    "ja": "{0}に最後の1回だけチャンス",
+    "ko": "{0}에게 마지막 기회 한 번"
+  },
+  "You voted out {0}.": {
+    "fr": "Vous avez éliminé {0}.",
+    "de": "Ihr habt {0} rausgewählt.",
+    "ru": "Вы выгнали {0}.",
+    "es": "Habéis expulsado a {0}.",
+    "ja": "{0}を追放しました。",
+    "ko": "{0}을(를) 내보냈어요."
+  },
+  "You voted out {0}, a civilian.": {
+    "fr": "Vous avez éliminé {0}, un civil.",
+    "de": "Ihr habt {0} rausgewählt, einen Zivilisten.",
+    "ru": "Вы выгнали {0} — это мирный житель.",
+    "es": "Habéis expulsado a {0}, un civil.",
+    "ja": "追放した {0} は市民でした。",
+    "ko": "내보낸 {0}은(는) 시민이었어요."
+  },
+  "A: {0} vs B: {1}": {
+    "fr": "A : {0} vs B : {1}",
+    "de": "A: {0} gegen B: {1}",
+    "ru": "A: {0} против B: {1}",
+    "es": "A: {0} vs B: {1}",
+    "ja": "A派 {0} 対 B派 {1}",
+    "ko": "A: {0} vs B: {1}"
+  },
+  "{0} Confessed!": {
+    "fr": "{0} ont avoué !",
+    "de": "{0} haben zugegeben!",
+    "ru": "Признались: {0}!",
+    "es": "¡{0} han confesado!",
+    "ja": "{0}人が「やったことがある」と答えた！",
+    "ko": "{0}명이 인정했어요!"
+  },
+  "Exact Answer: {0}": {
+    "fr": "Réponse exacte : {0}",
+    "de": "Genaue Antwort: {0}",
+    "ru": "Точный ответ: {0}",
+    "es": "Respuesta exacta: {0}",
+    "ja": "正解：{0}",
+    "ko": "정확한 답: {0}"
+  },
+  "Closest: {0}": {
+    "fr": "Les plus proches : {0}",
+    "de": "Am nächsten: {0}",
+    "ru": "Ближе всех: {0}",
+    "es": "Más cercanos: {0}",
+    "ja": "一番近い人：{0}",
+    "ko": "가장 가까운 사람: {0}"
+  },
+  "Correct (+1): {0}": {
+    "fr": "Bonne réponse (+1) : {0}",
+    "de": "Richtig (+1): {0}",
+    "ru": "Верно (+1): {0}",
+    "es": "Correcto (+1): {0}",
+    "ja": "正解（+1）：{0}",
+    "ko": "정답 (+1): {0}"
+  },
+  "Next artist: {0}": {
+    "fr": "Prochain dessinateur : {0}",
+    "de": "Nächster Zeichner: {0}",
+    "ru": "Следующий художник: {0}",
+    "es": "Siguiente dibujante: {0}",
+    "ja": "次の絵かき：{0}",
+    "ko": "다음 그리는 사람: {0}"
+  },
+  "{0} of {1} · Draw your word": {
+    "fr": "{0} sur {1} · Dessinez votre mot",
+    "de": "{0} von {1} · Zeichne dein Wort",
+    "ru": "{0} из {1} · Нарисуйте слово",
+    "es": "{0} de {1} · Dibuja tu palabra",
+    "ja": "{0}/{1} · お題を絵にしよう",
+    "ko": "{0}/{1} · 단어를 그리세요"
+  },
+  "{0} of {1} · Describe the drawing": {
+    "fr": "{0} sur {1} · Décrivez le dessin",
+    "de": "{0} von {1} · Beschreibe das Bild",
+    "ru": "{0} из {1} · Опишите рисунок",
+    "es": "{0} de {1} · Describe el dibujo",
+    "ja": "{0}/{1} · 絵を言葉にしよう",
+    "ko": "{0}/{1} · 그림을 설명하세요"
+  },
+  "{0} of {1} · Draw the caption": {
+    "fr": "{0} sur {1} · Dessinez la proposition",
+    "de": "{0} von {1} · Zeichne die Vermutung",
+    "ru": "{0} из {1} · Нарисуйте догадку",
+    "es": "{0} de {1} · Dibuja la suposición",
+    "ja": "{0}/{1} · 予想を絵にしよう",
+    "ko": "{0}/{1} · 추측을 그림으로"
+  },
+  "{0} · off by {1}": {
+    "fr": "{0} · écart de {1}",
+    "de": "{0} · daneben um {1}",
+    "ru": "{0} · мимо на {1}",
+    "es": "{0} · error de {1}",
+    "ja": "{0} · {1} ずれ",
+    "ko": "{0} · {1} 차이"
+  },
+  "{0} rooms nearby": {
+    "fr": "{0} salles à proximité",
+    "de": "{0} Räume in der Nähe",
+    "ru": "{0} комнат рядом",
+    "es": "{0} salas cerca",
+    "ja": "近くに{0}ルーム",
+    "ko": "근처 방 {0}개"
+  },
+  "{0}’s Room": {
+    "fr": "Salon de {0}",
+    "de": "{0}s Raum",
+    "ru": "Комната {0}",
+    "es": "Sala de {0}",
+    "ja": "{0}のルーム",
+    "ko": "{0}의 방"
+  },
+  "Continuing in {0}s": {
+    "fr": "Suite dans {0} s",
+    "de": "Weiter in {0} s",
+    "ru": "Продолжение через {0} с",
+    "es": "Continúa en {0} s",
+    "ja": "{0}秒後に続行",
+    "ko": "{0}초 후 계속"
+  },
+  "Need {0}+ Players": {
+    "fr": "{0}+ joueurs requis",
+    "de": "Mind. {0} Spieler",
+    "ru": "Нужно от {0} игроков",
+    "es": "Se necesitan {0}+ jugadores",
+    "ja": "{0}人以上必要",
+    "ko": "{0}명 이상 필요"
+  },
+  "{0} · {1} votes": {
+    "fr": "{0} · {1} voix",
+    "de": "{0} · {1} Stimmen",
+    "ru": "{0} · {1} голосов",
+    "es": "{0} · {1} votos",
+    "ja": "{0} · {1}票",
+    "ko": "{0} · {1}표"
+  },
+  "Team score · {0}": {
+    "fr": "Score d'équipe · {0}",
+    "de": "Teampunkte · {0}",
+    "ru": "Счёт команды · {0}",
+    "es": "Puntuación del equipo · {0}",
+    "ja": "チームスコア · {0}",
+    "ko": "팀 점수 · {0}"
+  },
+  "{0} dilemmas": {
+    "fr": "{0} dilemmes",
+    "de": "{0} Dilemmata",
+    "ru": "Дилемм: {0}",
+    "es": "{0} dilemas",
+    "ja": "全{0}問",
+    "ko": "총 {0}문제"
+  },
+  "Round {0} / {1}": {
+    "fr": "Manche {0} / {1}",
+    "de": "Runde {0} / {1}",
+    "ru": "Раунд {0} / {1}",
+    "es": "Ronda {0} / {1}",
+    "ja": "ラウンド {0} / {1}",
+    "ko": "라운드 {0} / {1}"
+  },
+  "{0} of {1} submitted": {
+    "fr": "{0} sur {1} ont envoyé",
+    "de": "{0} von {1} abgegeben",
+    "ru": "Отправили {0} из {1}",
+    "es": "{0} de {1} enviados",
+    "ja": "{0}/{1} 提出済み",
+    "ko": "{0}/{1} 제출 완료"
+  },
+  "{0} fingers left": {
+    "fr": "{0} doigts restants",
+    "de": "Noch {0} Finger",
+    "ru": "Осталось пальцев: {0}",
+    "es": "Quedan {0} dedos",
+    "ja": "残り指 {0}本",
+    "ko": "남은 손가락 {0}개"
+  },
+  "Try again — it’s not “{0}”": {
+    "fr": "Réessayez — ce n’est pas « {0} »",
+    "de": "Nochmal — „{0}“ ist es nicht",
+    "ru": "Попробуйте ещё — это не «{0}»",
+    "es": "Inténtalo de nuevo: no es «{0}»",
+    "ja": "違います —「{0}」ではありません",
+    "ko": "다시 해보세요 — '{0}'이(가) 아니에요"
+  },
+  "Your guess · {0}": {
+    "fr": "Votre proposition · {0}",
+    "de": "Deine Vermutung · {0}",
+    "ru": "Ваша догадка · {0}",
+    "es": "Tu suposición · {0}",
+    "ja": "あなたの予想 · {0}",
+    "ko": "내 추측 · {0}"
+  },
+  "Target {0}": {
+    "fr": "Cible {0}",
+    "de": "Ziel {0}",
+    "ru": "Цель {0}",
+    "es": "Objetivo {0}",
+    "ja": "お題 {0}",
+    "ko": "목표 {0}"
+  },
+  "Team {0}": {
+    "fr": "Équipe {0}",
+    "de": "Team {0}",
+    "ru": "Команда {0}",
+    "es": "Equipo {0}",
+    "ja": "チーム {0}",
+    "ko": "팀 {0}"
+  },
+  "Chain {0} / {1}": {
+    "fr": "Chaîne {0} / {1}",
+    "de": "Kette {0} / {1}",
+    "ru": "Цепочка {0} / {1}",
+    "es": "Cadena {0} / {1}",
+    "ja": "連鎖 {0} / {1}",
+    "ko": "체인 {0} / {1}"
+  },
+  "Team total · {0}": {
+    "fr": "Total d'équipe · {0}",
+    "de": "Team gesamt · {0}",
+    "ru": "Итого команды · {0}",
+    "es": "Total del equipo · {0}",
+    "ja": "チーム合計 · {0}",
+    "ko": "팀 합계 · {0}"
+  },
+  "{0}'s Room · {1} ({2}/{3})": {
+    "fr": "Salon de {0} · {1} ({2}/{3})",
+    "de": "{0}s Raum · {1} ({2}/{3})",
+    "ru": "Комната {0} · {1} ({2}/{3})",
+    "es": "Sala de {0} · {1} ({2}/{3})",
+    "ja": "{0}のルーム · {1}（{2}/{3}人）",
+    "ko": "{0}의 방 · {1} ({2}/{3})"
+  },
+  "{0} Nearby Rooms": {
+    "fr": "{0} salles à proximité",
+    "de": "{0} Räume in der Nähe",
+    "ru": "{0} комнат рядом",
+    "es": "{0} salas cercanas",
+    "ja": "近くのルーム {0}件",
+    "ko": "근처 방 {0}개"
+  },
+  "{0}'s Room": {
+    "fr": "Salon de {0}",
+    "de": "{0}s Raum",
+    "ru": "Комната {0}",
+    "es": "Sala de {0}",
+    "ja": "{0}のルーム",
+    "ko": "{0}의 방"
+  },
+  "View All {0} Rooms": {
+    "fr": "Voir les {0} salles",
+    "de": "Alle {0} Räume ansehen",
+    "ru": "Все {0} комнат",
+    "es": "Ver las {0} salas",
+    "ja": "{0}件のルームをすべて見る",
+    "ko": "방 {0}개 모두 보기"
+  },
+  "{0} games": {
+    "fr": "{0} jeux",
+    "de": "{0} Spiele",
+    "ru": "{0} игр",
+    "es": "{0} juegos",
+    "ja": "{0}ゲーム",
+    "ko": "{0}개 게임"
+  },
+  "{0} words": {
+    "fr": "{0} mots",
+    "de": "{0} Wörter",
+    "ru": "{0} слов",
+    "es": "{0} palabras",
+    "ja": "{0}語",
+    "ko": "{0}개 단어"
+  },
+  "Preview · 1 of {0} cards": {
+    "fr": "Aperçu · 1 carte sur {0}",
+    "de": "Vorschau · 1 von {0} Karten",
+    "ru": "Просмотр · 1 из {0} карточек",
+    "es": "Vista previa · 1 de {0} cartas",
+    "ja": "プレビュー · {0}問中1問",
+    "ko": "미리보기 · {0}장 중 1장"
+  },
+  "Page {0}": {
+    "fr": "Page {0}",
+    "de": "Seite {0}",
+    "ru": "Стр. {0}",
+    "es": "Página {0}",
+    "ja": "{0}ページ",
+    "ko": "{0}페이지"
+  },
+  "Edit {0}": {
+    "fr": "Modifier {0}",
+    "de": "{0} bearbeiten",
+    "ru": "Изменить {0}",
+    "es": "Editar {0}",
+    "ja": "{0}を編集",
+    "ko": "{0} 편집"
+  },
+  "Use {0} characters or fewer.": {
+    "fr": "Utilisez {0} caractères maximum.",
+    "de": "Verwende höchstens {0} Zeichen.",
+    "ru": "Используйте не более {0} символов.",
+    "es": "Usa {0} caracteres como máximo.",
+    "ja": "{0}文字以内で入力してください。",
+    "ko": "{0}자 이내로 입력하세요."
+  },
+  "Unlock {0} Pro packs": {
+    "fr": "Débloquez {0} packs Pro",
+    "de": "{0} Pro-Pakete freischalten",
+    "ru": "Откройте {0} Pro-наборов",
+    "es": "Desbloquea {0} paquetes Pro",
+    "ja": "Proパック {0}種類を解放",
+    "ko": "Pro 팩 {0}개 잠금 해제"
+  },
+  "{0} seen": {
+    "fr": "{0} vues",
+    "de": "{0} gespielt",
+    "ru": "Сыграно: {0}",
+    "es": "{0} vistas",
+    "ja": "{0}問プレイ済み",
+    "ko": "{0}개 플레이함"
+  },
+  "{0} added · Need {1}": {
+    "fr": "{0} ajoutés · {1} requis",
+    "de": "{0} hinzugefügt · {1} nötig",
+    "ru": "Добавлено: {0} · нужно {1}",
+    "es": "{0} añadidos · se necesitan {1}",
+    "ja": "{0}人追加済み · あと{1}人必要",
+    "ko": "{0}명 추가 · {1}명 필요"
+  },
+  "Decrease {0}": {
+    "fr": "Diminuer {0}",
+    "de": "{0} verringern",
+    "ru": "Уменьшить {0}",
+    "es": "Bajar {0}",
+    "ja": "{0}を減らす",
+    "ko": "{0} 줄이기"
+  },
+  "Increase {0}": {
+    "fr": "Augmenter {0}",
+    "de": "{0} erhöhen",
+    "ru": "Увеличить {0}",
+    "es": "Subir {0}",
+    "ja": "{0}を増やす",
+    "ko": "{0} 늘리기"
+  },
+  "All {0} Pro packs unlocked & ready": {
+    "fr": "Les {0} packs Pro sont débloqués et prêts",
+    "de": "Alle {0} Pro-Pakete freigeschaltet und bereit",
+    "ru": "Все {0} Pro-наборов открыты и готовы",
+    "es": "Los {0} paquetes Pro desbloqueados y listos",
+    "ja": "全{0}個のProパックが解放済み・いつでも開始",
+    "ko": "Pro 팩 {0}개 모두 해금 · 바로 시작 가능"
+  },
+  "All {0} Pro packs · Friends join free": {
+    "fr": "Les {0} packs Pro · Amis gratuits",
+    "de": "Alle {0} Pro-Pakete · Freunde gratis",
+    "ru": "Все {0} Pro-наборов · друзья бесплатно",
+    "es": "Los {0} paquetes Pro · amigos gratis",
+    "ja": "全{0}個のProパック · 友達は無料参加",
+    "ko": "Pro 팩 {0}개 전체 · 친구 무료 참여"
+  },
+  "Enable {0}": {
+    "fr": "Activer : {0}",
+    "de": "Aktivieren: {0}",
+    "ru": "Включить: {0}",
+    "es": "Activar {0}",
+    "ja": "{0}を有効にする",
+    "ko": "{0} 적용하기"
+  },
+  "{0} due today  •  {1}": {
+    "fr": "{0} aujourd'hui  •  {1}",
+    "de": "{0} heute  •  {1}",
+    "ru": "{0} сегодня  •  {1}",
+    "es": "{0} hoy  •  {1}",
+    "ja": "本日のお支払い {0}  •  {1}",
+    "ko": "오늘 결제 {0}  •  {1}"
+  },
+  "POPULAR · SAVE {0}%": {
+    "fr": "POPULAIRE · -{0}%",
+    "de": "BELIEBT · -{0}%",
+    "ru": "ХИТ · -{0}%",
+    "es": "POPULAR · -{0}%",
+    "ja": "人気・{0}%オフ",
+    "ko": "인기 · {0}% 할인"
+  },
+  "Just {0} billed yearly": {
+    "fr": "Seulement {0}/an",
+    "de": "Nur {0}/Jahr",
+    "ru": "Всего {0}/год",
+    "es": "Solo {0}/año",
+    "ja": "年額わずか {0}",
+    "ko": "연간 {0} 결제"
+  },
+  "One-time payment of {0}. No renewal.": {
+    "fr": "Paiement unique de {0}. Sans renouvellement.",
+    "de": "Einmalzahlung von {0}. Keine Verlängerung.",
+    "ru": "Разовая оплата {0}. Без продления.",
+    "es": "Pago único de {0}. Sin renovación.",
+    "ja": "{0} の一回払い。更新はありません。",
+    "ko": "{0} 일회성 결제. 갱신 없음."
+  },
+  "{0}, then {1}. Cancel anytime in Settings.": {
+    "fr": "{0}, puis {1}. Résiliez à tout moment dans Réglages.",
+    "de": "{0}, dann {1}. Jederzeit in den Einstellungen kündbar.",
+    "ru": "{0}, затем {1}. Отменить можно в любой момент в настройках.",
+    "es": "{0}, luego {1}. Cancela cuando quieras en Ajustes.",
+    "ja": "{0}、その後 {1}。設定からいつでも解約できます。",
+    "ko": "{0}, 이후 {1}. 설정에서 언제든지 해지할 수 있어요."
+  },
+  "Then {0}, auto-renews. Cancel anytime in Settings.": {
+    "fr": "Puis {0}, renouvellement automatique. Résiliez à tout moment dans Réglages.",
+    "de": "Dann {0}, automatische Verlängerung. Jederzeit in den Einstellungen kündbar.",
+    "ru": "Затем {0}, автопродление. Отменить можно в любой момент в настройках.",
+    "es": "Luego {0}, renovación automática. Cancela cuando quieras en Ajustes.",
+    "ja": "その後 {0} で自動更新。設定からいつでも解約できます。",
+    "ko": "이후 {0} 자동 갱신. 설정에서 언제든지 해지할 수 있어요."
+  },
+  "All {0} Pro question packs": {
+    "fr": "Les {0} packs de questions Pro",
+    "de": "Alle {0} Pro-Fragenpakete",
+    "ru": "Все {0} Pro-наборов вопросов",
+    "es": "Los {0} paquetes de preguntas Pro",
+    "ja": "全{0}個のPro質問パック",
+    "ko": "Pro 문제 팩 {0}개 전체"
+  },
+  "PLAY {0}": {
+    "fr": "JOUER {0}",
+    "de": "{0} SPIELEN",
+    "ru": "ИГРАТЬ {0}",
+    "es": "JUGAR {0}",
+    "ja": "{0} をプレイ",
+    "ko": "{0} 플레이"
+  },
+  "{0} nearby rooms": {
+    "fr": "{0} salles à proximité",
+    "de": "{0} Räume in der Nähe",
+    "ru": "{0} комнат рядом",
+    "es": "{0} salas cerca",
+    "ja": "近くに{0}件のルーム",
+    "ko": "근처 방 {0}개"
+  },
+  "Seer {0} inspected {1} ({2}).": {
+    "fr": "Le Voyant {0} a inspecté {1} ({2}).",
+    "de": "Seher {0} hat {1} geprüft ({2}).",
+    "ru": "Провидец {0} проверил {1} ({2}).",
+    "es": "El Vidente {0} inspeccionó a {1} ({2}).",
+    "ja": "占い師 {0} が {1} を調べました（{2}）。",
+    "ko": "예언자 {0}이(가) {1}을(를) 조사했어요 ({2})."
+  },
+  "Seer {0} checked Center #{1} ({2}) & #{3} ({4}).": {
+    "fr": "Le Voyant {0} a vérifié le centre n°{1} ({2}) et n°{3} ({4}).",
+    "de": "Seher {0} hat Mitte Nr. {1} ({2}) und Nr. {3} ({4}) geprüft.",
+    "ru": "Провидец {0} проверил центр №{1} ({2}) и №{3} ({4}).",
+    "es": "El Vidente {0} comprobó el centro n.º {1} ({2}) y n.º {3} ({4}).",
+    "ja": "占い師 {0} が中央 #{1}（{2}）と #{3}（{4}）を確認しました。",
+    "ko": "예언자 {0}이(가) 중앙 #{1}({2})과 #{3}({4})을(를) 확인했어요."
+  },
+  "Robber {0} stole {1}'s card and became {2}!": {
+    "fr": "Le Voleur {0} a volé la carte de {1} et est devenu {2} !",
+    "de": "Räuber {0} hat {1}s Karte gestohlen und ist {2} geworden!",
+    "ru": "Вор {0} украл карту {1} и стал {2}!",
+    "es": "¡El Ladrón {0} robó la carta de {1} y se convirtió en {2}!",
+    "ja": "怪盗 {0} が {1} のカードを盗み、{2} になりました！",
+    "ko": "도둑 {0}이(가) {1}의 카드를 훔쳐 {2}이(가) 됐어요!"
+  },
+  "Swapper {0} swapped {1} ↔ {2}!": {
+    "fr": "L'Échangeur {0} a échangé {1} ↔ {2} !",
+    "de": "Tauscher {0} hat {1} ↔ {2} getauscht!",
+    "ru": "Обменщик {0} поменял местами {1} ↔ {2}!",
+    "es": "¡El Cambiador {0} intercambió {1} ↔ {2}!",
+    "ja": "入れ替え師 {0} が {1} ↔ {2} を入れ替えました！",
+    "ko": "교환술사 {0}이(가) {1} ↔ {2}을(를) 바꿨어요!"
+  },
+  "Drunk {0} blindly swapped with Center #{1} and became {2}!": {
+    "fr": "L'Étourdi {0} a échangé à l'aveugle avec le centre n°{1} et est devenu {2} !",
+    "de": "Schussel {0} hat blind mit Mitte Nr. {1} getauscht und ist {2} geworden!",
+    "ru": "Растяпа {0} вслепую поменялся с центром №{1} и стал {2}!",
+    "es": "¡El Despistado {0} cambió a ciegas con el centro n.º {1} y se convirtió en {2}!",
+    "ja": "うっかり者 {0} が中央 #{1} と盲目交換し、{2} になりました！",
+    "ko": "얼렁뚱땅 {0}이(가) 중앙 #{1}과(와) 무작위로 바꿔 {2}이(가) 됐어요!"
+  },
+  "Insomniac {0} woke up at dawn and saw: {1}.": {
+    "fr": "L'Insomniaque {0} s'est réveillé à l'aube et a vu : {1}.",
+    "de": "Schlafloser {0} ist im Morgengrauen aufgewacht und sah: {1}.",
+    "ru": "Бессонник {0} проснулся на рассвете и увидел: {1}.",
+    "es": "El Insomne {0} se despertó al alba y vio: {1}.",
+    "ja": "不眠症 {0} が夜明けに目を覚まし、{1} を確認しました。",
+    "ko": "불면증 {0}이(가) 새벽에 깨어나 {1}을(를) 확인했어요."
+  },
+  "Free host matches today: {0} / {1}": {
+    "fr": "Parties gratuites aujourd'hui : {0} / {1}",
+    "de": "Gratis-Runden heute: {0} / {1}",
+    "ru": "Бесплатных игр сегодня: {0} / {1}",
+    "es": "Partidas gratis hoy: {0} / {1}",
+    "ja": "本日の無料ホスト残数：{0} / {1}",
+    "ko": "오늘 무료 호스트 남은 횟수: {0} / {1}"
+  },
+  "Unlimited LAN hosting · All {0} Pro packs · Friends join free": {
+    "fr": "LAN illimité · {0} packs Pro · Amis gratuits",
+    "de": "Unbegrenztes LAN · Alle {0} Pro-Pakete · Freunde gratis",
+    "ru": "Безлимитный LAN · Все {0} Pro-наборов · Друзья бесплатно",
+    "es": "LAN ilimitado · {0} paquetes Pro · Amigos gratis",
+    "ja": "無制限LAN・全{0}個のProパック・友達無料参加",
+    "ko": "무제한 LAN · Pro 팩 {0}개 전체 · 친구 무료 참가"
+  },
+  "Unlimited LAN hosting · All {0} Pro packs": {
+    "fr": "Hébergement LAN illimité · Tous les {0} packs Pro",
+    "de": "Unbegrenztes LAN-Hosting · Alle {0} Pro-Pakete",
+    "ru": "Безлимитный LAN-хост · Все {0} Pro-наборов",
+    "es": "Salas LAN ilimitadas · Todos los {0} paquetes Pro",
+    "ja": "無制限LANホスト・全{0}個のProパック解放済み",
+    "ko": "무제한 LAN 방 생성 · Pro 팩 {0}개 모두 잠금 해제"
+  }
+}

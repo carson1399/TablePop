@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000012C00000100000001 /* gameApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000012C00000100000001 /* gameApp.swift */; };
+		B00000022C00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000022C00000100000001 /* Assets.xcassets */; };
+		B00000552C00000100000001 /* GameSounds in Resources */ = {isa = PBXBuildFile; fileRef = F00000552C00000100000001 /* GameSounds */; };
+		B00000032C00000100000001 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000032C00000100000001 /* Theme.swift */; };
+		B00000042C00000100000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000042C00000100000001 /* Models.swift */; };
+		B00000052C00000100000001 /* SoundHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000052C00000100000001 /* SoundHaptics.swift */; };
+		B00000062C00000100000001 /* BlobCharacters.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000062C00000100000001 /* BlobCharacters.swift */; };
+		B00000072C00000100000001 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000072C00000100000001 /* AppStore.swift */; };
+		B00000082C00000100000001 /* QuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000082C00000100000001 /* QuestionBank.swift */; };
+		B2A73155A400000100000001 /* ExpansionQuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A73155A400000100000001 /* ExpansionQuestionBank.swift */; };
+		B00000092C00000100000001 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000092C00000100000001 /* RootTabView.swift */; };
+		B00000102C00000100000001 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000102C00000100000001 /* HomeView.swift */; };
+		B00000502C00000100000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000502C00000100000001 /* OnboardingView.swift */; };
+		B00000112C00000100000001 /* PlayersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000112C00000100000001 /* PlayersView.swift */; };
+		B00000122C00000100000001 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000122C00000100000001 /* LibraryView.swift */; };
+		B00000132C00000100000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000132C00000100000001 /* SettingsView.swift */; };
+		B00000142C00000100000001 /* SharedGameComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000142C00000100000001 /* SharedGameComponents.swift */; };
+		B2A73155A400000100000003 /* DrawingBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A73155A400000100000003 /* DrawingBoard.swift */; };
+		B00000152C00000100000001 /* ImposterGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000152C00000100000001 /* ImposterGameView.swift */; };
+		B00000162C00000100000001 /* MostLikelyToGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000162C00000100000001 /* MostLikelyToGameView.swift */; };
+		B00000172C00000100000001 /* CharadesGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000172C00000100000001 /* CharadesGameView.swift */; };
+		B00000182C00000100000001 /* NeverHaveIEverGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000182C00000100000001 /* NeverHaveIEverGameView.swift */; };
+		B00000192C00000100000001 /* TruthOrDareGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000192C00000100000001 /* TruthOrDareGameView.swift */; };
+		B2A73155A400000100000002 /* ExpansionGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A73155A400000100000002 /* ExpansionGameView.swift */; };
+		B00000202C00000100000001 /* WouldYouRatherGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000202C00000100000001 /* WouldYouRatherGameView.swift */; };
+		B00000212C00000100000001 /* FiveSecondChallengeGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000212C00000100000001 /* FiveSecondChallengeGameView.swift */; };
+		B00000222C00000100000001 /* HotPotatoGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000222C00000100000001 /* HotPotatoGameView.swift */; };
+		B00000512C00000100000001 /* CrocBiteGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000512C00000100000001 /* CrocBiteGameView.swift */; };
+		B00000522C00000100000001 /* BalloonPopGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000522C00000100000001 /* BalloonPopGameView.swift */; };
+		B00000562C00000100000001 /* GoldRushEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000562C00000100000001 /* GoldRushEngine.swift */; };
+		B00000602C00000100000001 /* GoldRushClassicCourse.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000602C00000100000001 /* GoldRushClassicCourse.swift */; };
+		B00000572C00000100000001 /* GoldRushGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000572C00000100000001 /* GoldRushGameView.swift */; };
+		B00000582C00000100000001 /* GoldMinerClassic.html in Resources */ = {isa = PBXBuildFile; fileRef = F00000582C00000100000001 /* GoldMinerClassic.html */; };
+		B00000612C00000100000001 /* ui_translations.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000612C00000100000001 /* ui_translations.json */; };
+		B00000622C00000100000001 /* ui_templates.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000622C00000100000001 /* ui_templates.json */; };
+		B00000632C00000100000001 /* content_translations.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000632C00000100000001 /* content_translations.json */; };
+		B00000532C00000100000001 /* CrownDropGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000532C00000100000001 /* CrownDropGameView.swift */; };
+		B00000542C00000100000001 /* CrownDropBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000542C00000100000001 /* CrownDropBoard.swift */; };
+		B00000232C00000100000001 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000232C00000100000001 /* Localization.swift */; };
+		B00000242C00000100000001 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F00000242C00000100000001 /* LaunchScreen.storyboard */; };
+		B000CA032C00000100000001 /* TablePopLaunch@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = F000CA032C00000100000001 /* TablePopLaunch@3x.png */; };
+		B000CA022C00000100000001 /* TablePopLaunch@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = F000CA022C00000100000001 /* TablePopLaunch@2x.png */; };
+		B000CA012C00000100000001 /* TablePopLaunch.png in Resources */ = {isa = PBXBuildFile; fileRef = F000CA012C00000100000001 /* TablePopLaunch.png */; };
+		B00000252C00000100000001 /* LANPartyServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000252C00000100000001 /* LANPartyServer.swift */; };
+		B00000262C00000100000001 /* OneNightWerewolfEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000262C00000100000001 /* OneNightWerewolfEngine.swift */; };
+		B00000272C00000100000001 /* OneNightLANGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000272C00000100000001 /* OneNightLANGameView.swift */; };
+		B00000282C00000100000001 /* UniversalLANEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000282C00000100000001 /* UniversalLANEngine.swift */; };
+		B00000492C00000100000001 /* UniversalPartyRounds.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000492C00000100000001 /* UniversalPartyRounds.swift */; };
+		B00000292C00000100000001 /* UniversalLANRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000292C00000100000001 /* UniversalLANRoomView.swift */; };
+		B00000302C00000100000001 /* StoreKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000302C00000100000001 /* StoreKitManager.swift */; };
+		B00000312C00000100000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F00000312C00000100000001 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000012C00000100000001 /* game.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = game.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000002C00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000012C00000100000001 /* gameApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = gameApp.swift; sourceTree = "<group>"; };
+		F00000022C00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000552C00000100000001 /* GameSounds */ = {isa = PBXFileReference; lastKnownFileType = folder; path = GameSounds; sourceTree = "<group>"; };
+		F00000032C00000100000001 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F00000042C00000100000001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		F00000052C00000100000001 /* SoundHaptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundHaptics.swift; sourceTree = "<group>"; };
+		F00000062C00000100000001 /* BlobCharacters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlobCharacters.swift; sourceTree = "<group>"; };
+		F00000072C00000100000001 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		F00000082C00000100000001 /* QuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionBank.swift; sourceTree = "<group>"; };
+		F2A73155A400000100000001 /* ExpansionQuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpansionQuestionBank.swift; sourceTree = "<group>"; };
+		F00000092C00000100000001 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		F00000102C00000100000001 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F00000502C00000100000001 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		F00000112C00000100000001 /* PlayersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayersView.swift; sourceTree = "<group>"; };
+		F00000122C00000100000001 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		F00000132C00000100000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F00000142C00000100000001 /* SharedGameComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedGameComponents.swift; sourceTree = "<group>"; };
+		F2A73155A400000100000003 /* DrawingBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingBoard.swift; sourceTree = "<group>"; };
+		F00000152C00000100000001 /* ImposterGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImposterGameView.swift; sourceTree = "<group>"; };
+		F00000162C00000100000001 /* MostLikelyToGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MostLikelyToGameView.swift; sourceTree = "<group>"; };
+		F00000172C00000100000001 /* CharadesGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharadesGameView.swift; sourceTree = "<group>"; };
+		F00000182C00000100000001 /* NeverHaveIEverGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeverHaveIEverGameView.swift; sourceTree = "<group>"; };
+		F00000192C00000100000001 /* TruthOrDareGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TruthOrDareGameView.swift; sourceTree = "<group>"; };
+		F2A73155A400000100000002 /* ExpansionGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpansionGameView.swift; sourceTree = "<group>"; };
+		F00000202C00000100000001 /* WouldYouRatherGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WouldYouRatherGameView.swift; sourceTree = "<group>"; };
+		F00000212C00000100000001 /* FiveSecondChallengeGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FiveSecondChallengeGameView.swift; sourceTree = "<group>"; };
+		F00000222C00000100000001 /* HotPotatoGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotPotatoGameView.swift; sourceTree = "<group>"; };
+		F00000512C00000100000001 /* CrocBiteGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrocBiteGameView.swift; sourceTree = "<group>"; };
+		F00000522C00000100000001 /* BalloonPopGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalloonPopGameView.swift; sourceTree = "<group>"; };
+		F00000562C00000100000001 /* GoldRushEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldRushEngine.swift; sourceTree = "<group>"; };
+		F00000602C00000100000001 /* GoldRushClassicCourse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldRushClassicCourse.swift; sourceTree = "<group>"; };
+		F00000572C00000100000001 /* GoldRushGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldRushGameView.swift; sourceTree = "<group>"; };
+		F00000582C00000100000001 /* GoldMinerClassic.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = GoldMinerClassic.html; sourceTree = "<group>"; };
+		F00000612C00000100000001 /* ui_translations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ui_translations.json; sourceTree = "<group>"; };
+		F00000622C00000100000001 /* ui_templates.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ui_templates.json; sourceTree = "<group>"; };
+		F00000632C00000100000001 /* content_translations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = content_translations.json; sourceTree = "<group>"; };
+		F00000532C00000100000001 /* CrownDropGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrownDropGameView.swift; sourceTree = "<group>"; };
+		F00000542C00000100000001 /* CrownDropBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrownDropBoard.swift; sourceTree = "<group>"; };
+		F00000232C00000100000001 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		F00000242C00000100000001 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F000CA032C00000100000001 /* TablePopLaunch@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TablePopLaunch@3x.png"; sourceTree = "<group>"; };
+		F000CA022C00000100000001 /* TablePopLaunch@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "TablePopLaunch@2x.png"; sourceTree = "<group>"; };
+		F000CA012C00000100000001 /* TablePopLaunch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = TablePopLaunch.png; sourceTree = "<group>"; };
+		F00000252C00000100000001 /* LANPartyServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LANPartyServer.swift; sourceTree = "<group>"; };
+		F00000262C00000100000001 /* OneNightWerewolfEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneNightWerewolfEngine.swift; sourceTree = "<group>"; };
+		F00000272C00000100000001 /* OneNightLANGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneNightLANGameView.swift; sourceTree = "<group>"; };
+		F00000282C00000100000001 /* UniversalLANEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalLANEngine.swift; sourceTree = "<group>"; };
+		F00000492C00000100000001 /* UniversalPartyRounds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalPartyRounds.swift; sourceTree = "<group>"; };
+		F00000292C00000100000001 /* UniversalLANRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalLANRoomView.swift; sourceTree = "<group>"; };
+		F00000302C00000100000001 /* StoreKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitManager.swift; sourceTree = "<group>"; };
+		F00000312C00000100000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F00000322C00000100000001 /* PartyClub.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = PartyClub.storekit; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000012C00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000012C00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000022C00000100000001 /* game */,
+				G00000032C00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000022C00000100000001 /* game */ = {
+			isa = PBXGroup;
+			children = (
+				F00000012C00000100000001 /* gameApp.swift */,
+				F00000002C00000100000001 /* Info.plist */,
+				F00000312C00000100000001 /* PrivacyInfo.xcprivacy */,
+				F00000322C00000100000001 /* PartyClub.storekit */,
+				F00000242C00000100000001 /* LaunchScreen.storyboard */,
+				F000CA032C00000100000001 /* TablePopLaunch@3x.png */,
+				F000CA022C00000100000001 /* TablePopLaunch@2x.png */,
+				F000CA012C00000100000001 /* TablePopLaunch.png */,
+				F00000022C00000100000001 /* Assets.xcassets */,
+				F00000552C00000100000001 /* GameSounds */,
+				G00000042C00000100000001 /* Core */,
+				G00000052C00000100000001 /* Data */,
+				G00000062C00000100000001 /* Views */,
+				G00000072C00000100000001 /* Games */,
+			);
+			path = game;
+			sourceTree = "<group>";
+		};
+		G00000032C00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000012C00000100000001 /* game.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G00000042C00000100000001 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F00000032C00000100000001 /* Theme.swift */,
+				F00000042C00000100000001 /* Models.swift */,
+				F00000052C00000100000001 /* SoundHaptics.swift */,
+				F00000062C00000100000001 /* BlobCharacters.swift */,
+				F00000072C00000100000001 /* AppStore.swift */,
+				F00000232C00000100000001 /* Localization.swift */,
+				F00000252C00000100000001 /* LANPartyServer.swift */,
+				F00000302C00000100000001 /* StoreKitManager.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		G00000052C00000100000001 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F00000082C00000100000001 /* QuestionBank.swift */,
+				F2A73155A400000100000001 /* ExpansionQuestionBank.swift */,
+				F00000612C00000100000001 /* ui_translations.json */,
+				F00000622C00000100000001 /* ui_templates.json */,
+				F00000632C00000100000001 /* content_translations.json */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		G00000062C00000100000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F00000092C00000100000001 /* RootTabView.swift */,
+				F00000102C00000100000001 /* HomeView.swift */,
+				F00000502C00000100000001 /* OnboardingView.swift */,
+				F00000112C00000100000001 /* PlayersView.swift */,
+				F00000122C00000100000001 /* LibraryView.swift */,
+				F00000132C00000100000001 /* SettingsView.swift */,
+				F00000142C00000100000001 /* SharedGameComponents.swift */,
+				F2A73155A400000100000003 /* DrawingBoard.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G00000072C00000100000001 /* Games */ = {
+			isa = PBXGroup;
+			children = (
+				F00000152C00000100000001 /* ImposterGameView.swift */,
+				F00000162C00000100000001 /* MostLikelyToGameView.swift */,
+				F00000172C00000100000001 /* CharadesGameView.swift */,
+				F00000182C00000100000001 /* NeverHaveIEverGameView.swift */,
+				F00000192C00000100000001 /* TruthOrDareGameView.swift */,
+				F2A73155A400000100000002 /* ExpansionGameView.swift */,
+				F00000202C00000100000001 /* WouldYouRatherGameView.swift */,
+				F00000212C00000100000001 /* FiveSecondChallengeGameView.swift */,
+				F00000222C00000100000001 /* HotPotatoGameView.swift */,
+				F00000512C00000100000001 /* CrocBiteGameView.swift */,
+				F00000522C00000100000001 /* BalloonPopGameView.swift */,
+				F00000562C00000100000001 /* GoldRushEngine.swift */,
+				F00000602C00000100000001 /* GoldRushClassicCourse.swift */,
+				F00000572C00000100000001 /* GoldRushGameView.swift */,
+				F00000582C00000100000001 /* GoldMinerClassic.html */,
+				F00000532C00000100000001 /* CrownDropGameView.swift */,
+				F00000542C00000100000001 /* CrownDropBoard.swift */,
+				F00000262C00000100000001 /* OneNightWerewolfEngine.swift */,
+				F00000272C00000100000001 /* OneNightLANGameView.swift */,
+				F00000282C00000100000001 /* UniversalLANEngine.swift */,
+				F00000492C00000100000001 /* UniversalPartyRounds.swift */,
+				F00000292C00000100000001 /* UniversalLANRoomView.swift */,
+			);
+			path = Games;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000012C00000100000001 /* game */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000022C00000100000001 /* Build configuration list for PBXNativeTarget "game" */;
+			buildPhases = (
+				S00000012C00000100000001 /* Sources */,
+				D00000012C00000100000001 /* Frameworks */,
+				R00000012C00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = game;
+			productName = game;
+			productReference = A00000012C00000100000001 /* game.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00000012C00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					T00000012C00000100000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = C00000012C00000100000001 /* Build configuration list for PBXProject "game" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000012C00000100000001;
+			productRefGroup = G00000032C00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000012C00000100000001 /* game */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00000012C00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000022C00000100000001 /* Assets.xcassets in Resources */,
+				B00000552C00000100000001 /* GameSounds in Resources */,
+				B00000242C00000100000001 /* LaunchScreen.storyboard in Resources */,
+				B000CA032C00000100000001 /* TablePopLaunch@3x.png in Resources */,
+				B000CA022C00000100000001 /* TablePopLaunch@2x.png in Resources */,
+				B000CA012C00000100000001 /* TablePopLaunch.png in Resources */,
+				B00000312C00000100000001 /* PrivacyInfo.xcprivacy in Resources */,
+				B00000582C00000100000001 /* GoldMinerClassic.html in Resources */,
+				B00000612C00000100000001 /* ui_translations.json in Resources */,
+				B00000622C00000100000001 /* ui_templates.json in Resources */,
+				B00000632C00000100000001 /* content_translations.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00000012C00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000012C00000100000001 /* gameApp.swift in Sources */,
+				B00000032C00000100000001 /* Theme.swift in Sources */,
+				B00000042C00000100000001 /* Models.swift in Sources */,
+				B00000052C00000100000001 /* SoundHaptics.swift in Sources */,
+				B00000062C00000100000001 /* BlobCharacters.swift in Sources */,
+				B00000072C00000100000001 /* AppStore.swift in Sources */,
+				B00000082C00000100000001 /* QuestionBank.swift in Sources */,
+				B2A73155A400000100000001 /* ExpansionQuestionBank.swift in Sources */,
+				B00000092C00000100000001 /* RootTabView.swift in Sources */,
+				B00000102C00000100000001 /* HomeView.swift in Sources */,
+				B00000502C00000100000001 /* OnboardingView.swift in Sources */,
+				B00000112C00000100000001 /* PlayersView.swift in Sources */,
+				B00000122C00000100000001 /* LibraryView.swift in Sources */,
+				B00000132C00000100000001 /* SettingsView.swift in Sources */,
+				B00000142C00000100000001 /* SharedGameComponents.swift in Sources */,
+				B2A73155A400000100000003 /* DrawingBoard.swift in Sources */,
+				B00000152C00000100000001 /* ImposterGameView.swift in Sources */,
+				B00000162C00000100000001 /* MostLikelyToGameView.swift in Sources */,
+				B00000172C00000100000001 /* CharadesGameView.swift in Sources */,
+				B00000182C00000100000001 /* NeverHaveIEverGameView.swift in Sources */,
+				B00000192C00000100000001 /* TruthOrDareGameView.swift in Sources */,
+				B2A73155A400000100000002 /* ExpansionGameView.swift in Sources */,
+				B00000202C00000100000001 /* WouldYouRatherGameView.swift in Sources */,
+				B00000212C00000100000001 /* FiveSecondChallengeGameView.swift in Sources */,
+				B00000222C00000100000001 /* HotPotatoGameView.swift in Sources */,
+				B00000512C00000100000001 /* CrocBiteGameView.swift in Sources */,
+				B00000522C00000100000001 /* BalloonPopGameView.swift in Sources */,
+				B00000562C00000100000001 /* GoldRushEngine.swift in Sources */,
+				B00000602C00000100000001 /* GoldRushClassicCourse.swift in Sources */,
+				B00000572C00000100000001 /* GoldRushGameView.swift in Sources */,
+				B00000532C00000100000001 /* CrownDropGameView.swift in Sources */,
+				B00000542C00000100000001 /* CrownDropBoard.swift in Sources */,
+				B00000232C00000100000001 /* Localization.swift in Sources */,
+				B00000252C00000100000001 /* LANPartyServer.swift in Sources */,
+				B00000262C00000100000001 /* OneNightWerewolfEngine.swift in Sources */,
+				B00000272C00000100000001 /* OneNightLANGameView.swift in Sources */,
+				B00000282C00000100000001 /* UniversalLANEngine.swift in Sources */,
+				B00000492C00000100000001 /* UniversalPartyRounds.swift in Sources */,
+				B00000292C00000100000001 /* UniversalLANRoomView.swift in Sources */,
+				B00000302C00000100000001 /* StoreKitManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E00000012C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E00000022C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E00000032C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 17;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = VAD222R4ZN;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = game/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.craosn.partyclub.game2026;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E00000042C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 17;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = VAD222R4ZN;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = game/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.craosn.partyclub.game2026;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000012C00000100000001 /* Build configuration list for PBXProject "game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000012C00000100000001 /* Debug */,
+				E00000022C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000022C00000100000001 /* Build configuration list for PBXNativeTarget "game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000032C00000100000001 /* Debug */,
+				E00000042C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P00000012C00000100000001 /* Project object */;
+}

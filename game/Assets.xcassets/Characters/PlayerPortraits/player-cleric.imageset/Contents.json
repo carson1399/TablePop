@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "player-cleric.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

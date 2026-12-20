@@ -1,0 +1,18 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+预览/
+
+# 大体积素材、录屏与本地工具文件（不入库）
+*.mp4
+*.MP4
+*.zip
+上架图/
+预览/
+generated_images/
+searched-images/
+.workbuddy/
+*.miora
+AppReview/

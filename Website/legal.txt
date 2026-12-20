@@ -1,0 +1,38 @@
+[privacy]
+Who this covers|适用范围
+This policy covers TablePop: Party Games, its local room pages and our support site. You can play without a TablePop account. We do not sell personal information, run third-party ads or track you across apps.|本政策适用于 TablePop: Party Games、扫码加入的房间网页及技术支持网站。游玩无需注册 TablePop 账号。我们不出售个人信息，不接入第三方广告，也不进行跨应用追踪。
+On your device|保存在设备上的内容
+TablePop remembers player names, avatar choices, settings and previously played prompt IDs on this device to set up future games and reduce repeats. Anyone using the same device may see saved names. Use nicknames, especially on a shared phone.|为了方便下次开局和减少重复出题，TablePop 在本机保存玩家名称、所选头像、偏好设置和已玩题目标识。共用手机的人可能看到保存的名称，建议使用昵称。
+Who sees your game|联机时谁能看到你的内容
+Local network access lets devices find and join rooms. The host’s device runs the room and processes local network addresses, player identifiers, reconnect tokens, names, avatars and game actions. Depending on the game and round, other players may see drawings, guesses, answers, votes, roles and scores. We do not send room play to a TablePop cloud server.|本地网络权限用于发现和加入房间。房主设备运行房间，处理局域网地址、玩家标识、重连凭证、昵称、头像和游戏操作。根据玩法和回合，其他玩家可能看到画作、猜词、回答、投票、身份和分数。对局内容不会上传到 TablePop 云端服务器。
+Joining by QR code|扫码与浏览器存储
+The code opens an HTTP page served by the host. Traffic is unencrypted. Use a trusted network and keep invitations private. Your browser may keep your nickname, avatar and reconnect token after you leave. Some games temporarily save a draft in the tab. Clear site data for the host address to remove these records. This may prevent reconnection.|二维码打开房主设备提供的 HTTP 网页，传输未经加密。请使用可信网络，勿公开房间邀请。离开后，浏览器仍可能保存昵称、头像及重连凭证。部分游戏还会在当前标签页暂存草稿。清除房主地址对应的网站数据即可移除这些记录，清除后可能无法重连。
+Motion and permissions|体感与权限
+Tilt controls use motion readings on the device to detect gestures. TablePop does not record your voice for imitation games. You can decline local network access and play on one phone. Review permissions in iOS Settings. Disabling access may limit the corresponding features.|体感玩法在设备上读取运动数据来判断翻转动作。声音模仿玩法不会录制你的声音。你可以拒绝本地网络权限，继续单机游玩。可在 iOS 设置中查看和调整授权，关闭后相关功能可能受限。
+Purchases and website visits|购买与网站访问
+Apple handles billing. We use StoreKit product identifiers and verified transaction status to unlock or restore Pro. We do not receive your card number. When you open our public site, Tencent Cloud may process your IP address, request time, browser details and requested path for delivery and security. These pages include no advertising or analytics scripts.|Apple 负责结算。我们通过 StoreKit 提供的商品标识和已验证的交易状态开通或恢复会员，不会收到你的银行卡号。访问公开网站时，腾讯云可能为加载页面和保障安全处理 IP 地址、访问时间、浏览器信息和请求路径。协议页面不含广告或统计脚本。
+Retention and deletion|保存与删除
+Room state is used during play and reconnection. Leaving cannot erase copies or screenshots held by others. Edit your players in the app or reset played card history in Settings. Local preferences persist until changed or deleted. Deleting the app removes its local data. Device backups, browser storage and Apple purchase records are managed separately.|房间状态用于对局和断线重连。离开房间无法清除其他人保存的副本或截图。你可以在应用内编辑玩家，在设置中重置已玩题目记录。本地偏好保留至修改或删除。删除 App 会移除本机应用数据。设备备份、浏览器存储及 Apple 购买记录需分别管理。
+Children and personal information|未成年人保护
+This service is not directed at young children. Minors should play with a guardian’s guidance. Do not share a child’s personal information in a room or support request. A guardian may contact us about information submitted by a child.|本服务不专门面向低龄儿童。未成年人应在监护人指导下游玩。请勿在房间或反馈中披露儿童个人信息。监护人如发现儿童向我们提供了个人信息，可联系我们处理。
+Your choices and contact|你的权利与联系
+If you email carsonstudio.apps@gmail.com, we use your address, message and attachments to respond and keep them only as necessary for support or legal obligations. You may ask to access, correct or delete information we hold or withdraw consent where applicable. We cannot remotely access local game data. We will date revisions here and request consent where required.|如向 carsonstudio.apps@gmail.com 发送邮件，我们使用邮箱地址、正文和附件处理反馈，仅在解决问题或履行法定义务所需期间保留。你可联系申请查阅、更正、删除我们持有的信息，或在适用时撤回同意。我们无法远程读取本地游戏数据。政策修订时会更新日期，并在需要时征求同意。
+[terms]
+About TablePop|服务与适用范围
+These terms cover TablePop: Party Games and its local room pages. Please read them before playing or joining by QR code. If you disagree, do not use the service. The Apple Standard EULA governs the App Store software license. These terms supplement it for gameplay and membership.|本协议适用于 TablePop: Party Games 和局域网房间网页。开始游戏或扫码加入前请阅读，如不同意请勿使用。通过 App Store 获取的软件许可适用 Apple 标准最终用户许可协议，本协议补充说明游戏和会员服务。
+Play by choice|自愿参与与安全
+Anyone may skip a question, decline a challenge or stop playing. Never pressure anyone to drink, disclose private facts or take risks. Keep a secure grip during motion games. Minors should play with guardian guidance and obtain any required permission before purchasing.|每位玩家都可以跳过问题、拒绝挑战或随时退出。不要强迫他人饮酒、透露隐私或做危险动作。体感游戏时请握稳设备。未成年人应在监护人指导下参与，购买前应取得所需的监护人同意。
+Local rooms|局域网房间
+The host’s device runs the session. Invite only trusted people and use a trusted network. A network change, host exit or browser cleanup may interrupt play or prevent reconnection. Scores and virtual items are for play only, have no cash value and may not be used for betting.|房间由房主设备运行。请仅邀请可信玩家，使用可信网络。切换网络、房主退出或清理浏览器数据可能中断游戏或导致无法重连。分数和虚拟道具仅供娱乐，不能兑换现金或用于赌博。
+Drawings, names and answers|玩家内容与行为
+You keep your rights in what you create. Only submit content you may share. Allow room devices to transmit and display it as needed for play. Do not harass others, impersonate anyone, disclose private information or disrupt rooms. Ask before recording or sharing another player’s content.|你保留对原创内容的权利。请仅提交有权分享的内容，并允许房间设备在游戏所需范围内传输和展示。不得骚扰、冒充他人、泄露隐私或干扰房间。录制或转发其他玩家的内容前，请先获得同意。
+Pro and billing|会员与计费
+Free games and Pro content are identified in the app. Weekly and annual subscriptions renew automatically. If offered, a lifetime unlock is a one-time purchase with no renewal. Check Apple’s confirmation sheet for price, currency, period and trial eligibility. Apple charges your Apple Account when you confirm a paid purchase.|免费玩法和会员内容以应用内标识为准。周订阅和年订阅会自动续费。如提供终身解锁，该选项为一次性购买，不会自动续费。价格、币种、周期和试用资格以 Apple 确认页为准。确认付费购买时，由 Apple 通过你的 Apple 账户扣款。
+Trials, renewal and cancellation|试用、续费与取消
+Unless canceled, a trial converts to the paid plan shown at sign-up. Cancel at least 24 hours before the trial or current period ends to avoid the next charge. Apple may charge during the final 24 hours. Use iOS Settings → your name → Subscriptions. Deleting TablePop does not cancel a subscription. Check Apple for your access end date.|如未取消，试用结束后将按开通时展示的方案转为付费订阅。为避免下次扣费，请至少在试用或当期结束前 24 小时取消。Apple 可能在最后 24 小时内扣款。可前往 iOS「设置 → 你的姓名 → 订阅」管理。删除 App 不会取消订阅。权益截止时间以 Apple 显示为准。
+Restores and refunds|恢复购买与退款
+Use Restore Purchases in Settings with the original Apple Account to recover eligible purchases. Request refunds through Apple at reportaproblem.apple.com. Eligibility depends on Apple’s process and applicable law.|使用原购买时的 Apple 账户，在设置中选择「恢复购买」以恢复符合条件的权益。退款可通过 reportaproblem.apple.com 向 Apple 申请，处理结果依 Apple 流程和适用法律确定。
+Content and software|知识产权
+The software, artwork, audio and prompt packs belong to their respective rights holders. Do not redistribute or resell them without permission. Applicable third-party licenses and rights granted by law remain in effect.|软件、美术、音频和题包归各自权利人所有。未经许可不得擅自分发或转售。第三方许可及法律赋予你的权利继续有效。
+Updates and support|变更与联系
+Features and prompts may change. We will identify revisions by date and give notice when required. Nothing here limits mandatory consumer rights. For help with a room or membership, email carsonstudio.apps@gmail.com.|玩法和题目可能调整。协议修订会标明日期，必要时另行通知。本协议不限制消费者依法享有的强制性权利。遇到房间或会员问题，请联系 carsonstudio.apps@gmail.com。

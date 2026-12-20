@@ -1,0 +1,60 @@
+BANK imposter 230
+BANK mostLikelyTo 164
+BANK charades 278
+BANK neverHaveIEver 163
+BANK truthOrDare 162
+BANK wouldYouRather 160
+BANK fiveSecondChallenge 162
+BANK hotPotato 160
+BANK sketchRelay 120
+BANK clueLimit 60
+BANK soundOff 80
+BANK roomSync 50
+BANK flashMemory 80
+BANK factDash 50
+BANK orderUp 60
+BANK closestCall 80
+BANK drawAndGuess 200
+BANK 178 packs 2259 cards 0 issues
+PASS solo handlers · roster 2...12, turn rotation, deck exhaustion, scoring, timers, packs
+PACK SIZES factDash [5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+PACK SIZES orderUp [6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+PACK SIZES flashMemory [8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+PACK SIZES clueLimit [6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+PACK SIZES soundOff [8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+PACK SIZES drawAndGuess [20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+MATCH [0, 1, 2] [0, 0, 0]
+MATCH [0, 0, 1, 1] [0, 0, 0, 0]
+MATCH [0, 0, 1, 1, 2] [0, 0, 0, 0, 0]
+MATCH [0, 0, 1] [1, 1, 0]
+MATCH [0, 0, 0] [1, 1, 1]
+SAME 20 YES, first seat 0 counted 20 scores by identity [0, 0, 0, 0]
+SAME 20 YES, first seat 1 counted 20 scores by identity [0, 0, 0, 0]
+SAME 20 YES, first seat 2 counted 20 scores by identity [0, 0, 0, 0]
+SAME 20 YES, first seat 3 counted 20 scores by identity [0, 0, 0, 0]
+FINGERS first zero 0 summary false responses 17 scores [0, 1, 1, 1]
+FINGERS first zero 1 summary false responses 18 scores [1, 0, 1, 1]
+FINGERS first zero 2 summary false responses 19 scores [1, 1, 0, 1]
+FINGERS first zero 3 summary true responses 20 scores [1, 1, 1, 0]
+DRAW duo total 3
+DRAW n 3 scores [4, 3, 5]
+DRAW n 4 scores [5, 3, 5, 7]
+DRAW n 6 scores [7, 3, 5, 7, 9, 11]
+DRAW n 12 scores [13, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23]
+12 players factDash turns 12 unique 12
+12 players orderUp turns 12 unique 12
+12 players flashMemory turns 12 unique 12
+12 players closestCall turns 1 unique 1
+12 players clueLimit turns 12 unique 12
+12 players soundOff turns 12 unique 12
+FREE factDash distinct available 15 12 seats x 1...3 verified
+FREE orderUp distinct available 18 12 seats x 1...3 verified
+FREE flashMemory distinct available 24 12 seats x 1...3 verified
+FREE clueLimit distinct available 18 12 seats x 1...3 verified
+FREE soundOff distinct available 24 12 seats x 1...3 verified
+ALL SOLO factDash 50
+ALL SOLO flashMemory 80
+ALL SOLO orderUp 60
+ALL SOLO clueLimit 60
+ALL SOLO soundOff 80
+ALL SOLO closestCall tied and exact

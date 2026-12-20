@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "role-painter.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
